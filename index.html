@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soundpad - Полное руководство по использованию</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-volume-up"></i>
+                    <h1>Soundpad Guide</h1>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="#installation">Установка</a></li>
+                        <li><a href="#interface">Интерфейс</a></li>
+                        <li><a href="#usage">Использование</a></li>
+                        <li><a href="#keybinds">Горячие клавиши</a></li>
+                        <li><a href="#troubleshooting">Решение проблем</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <div class="platform-selector">
+            <button class="platform-btn active" data-platform="windows">
+                <i class="fab fa-windows"></i> Windows
+            </button>
+            <button class="platform-btn" data-platform="mac">
+                <i class="fab fa-apple"></i> macOS
+            </button>
+            <button class="platform-btn" data-platform="linux">
+                <i class="fab fa-linux"></i> Linux
+            </button>
+        </div>
+        <section class="content-section active" id="introduction">
+            <h1>Полное руководство по использованию Soundpad</h1>
+            <p>Soundpad — это программа, которая позволяет воспроизводить звуки через микрофон в любых голосовых чатах и программах, таких как Discord, Skype, TeamSpeak, CS:GO, Dota 2 и многих других.</p>
+            
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1590602847866-f0256d4016f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Soundpad в действии" class="guide-image">
+                <p class="image-caption">Soundpad позволяет добавлять звуковые эффекты в голосовое общение</p>
+            </div>
+            
+            <p>В этом руководстве вы узнаете, как установить, настроить и эффективно использовать Soundpad на вашей платформе. Интерфейс программы интуитивно понятен, но некоторые тонкости настройки помогут вам раскрыть весь её потенциал.</p>
+            
+            <div class="tips">
+                <h3>Для кого это руководство?</h3>
+                <p>Это руководство подойдет как новичкам, которые только начинают знакомство с Soundpad, так и опытным пользователям, которые хотят узнать о продвинутых функциях программы и решении возможных проблем.</p>
+            </div>
+        </section>
+        <section class="content-section" id="installation">
+            <h2>Установка Soundpad</h2>
+            
+            <div class="step">
+                <h3><span class="step-number">1</span> Загрузка программы</h3>
+                <p>Перейдите на официальный сайт Soundpad и скачайте установщик для вашей операционной системы.</p>
+                
+                <div class="platform-specific windows">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1614332287897-cdc481fa8b7c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Загрузка Soundpad для Windows" class="guide-image">
+                        <p class="image-caption">Загрузка установщика для Windows</p>
+                    </div>
+                    <p>Для Windows выберите версию, совместимую с вашей системой (32-бит или 64-бит).</p>
+                </div>
+                
+                <div class="platform-specific mac">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Загрузка Soundpad для macOS" class="guide-image">
+                        <p class="image-caption">Версия Soundpad для macOS</p>
+                    </div>
+                    <p>Для macOS скачайте версию для Mac с официального сайта. Убедитесь, что ваша система соответствует требованиям.</p>
+                </div>
+                
+                <div class="platform-specific linux">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Загрузка Soundpad для Linux" class="guide-image">
+                        <p class="image-caption">Soundpad на Linux через Wine</p>
+                    </div>
+                    <p>Для Linux вы можете скачать версию для Linux или использовать Wine для запуска Windows-версии. Некоторые дистрибутивы Linux могут иметь Soundpad в своих репозиториях.</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">2</span> Установка программы</h3>
+                <p>Запустите скачанный установщик и следуйте инструкциям мастера установки.</p>
+                
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Установка Soundpad" class="guide-image">
+                    <p class="image-caption">Процесс установки Soundpad</p>
+                </div>
+                
+                <p>Во время установки выберите желаемый язык и папку для установки программы. Рекомендуется оставить настройки по умолчанию, если вы не уверены в своих действиях.</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">3</span> Первый запуск и настройка аудио</h3>
+                <p>После установки запустите Soundpad. При первом запуске программа предложит настроить аудиоустройства.</p>
+                
+                <div class="tips">
+                    <h3>Совет по настройке</h3>
+                    <p>Убедитесь, что в настройках звука вашей системы выбран правильный микрофон и наушники/колонки. В Soundpad выберите виртуальный микрофон Soundpad в качестве устройства ввода для программ, в которых вы хотите использовать звуки.</p>
+                </div>
+                
+                <p>Важно правильно настроить устройства ввода и вывода, чтобы Soundpad работал корректно с другими приложениями.</p>
+            </div>
+        </section>
+        <section class="content-section" id="interface">
+            <h2>Интерфейс Soundpad</h2>
+            
+            <div class="step">
+                <h3><span class="step-number">1</span> Основные элементы интерфейса</h3>
+                <p>Интерфейс Soundpad интуитивно понятен и состоит из нескольких ключевых областей:</p>
+                
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Интерфейс Soundpad" class="guide-image">
+                    <p class="image-caption">Основной интерфейс Soundpad</p>
+                </div>
+                
+                <ul>
+                    <li><strong>Библиотека звуков</strong> - список всех добавленных звуков с возможностью сортировки и группировки</li>
+                    <li><strong>Панель управления воспроизведением</strong> - кнопки для воспроизведения, остановки и управления звуками</li>
+                    <li><strong>Настройки записи</strong> - параметры для записи новых звуков с микрофона или других источников</li>
+                    <li><strong>Панель громкости</strong> - регуляторы громкости для микрофона и звуков, а также настройки баланса</li>
+                    <li><strong>Панель горячих клавиш</strong> - настройка быстрого доступа к часто используемым звукам</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">2</span> Добавление звуков в библиотеку</h3>
+                <p>Вы можете добавить звуки несколькими способами:</p>
+                <ul>
+                    <li>Перетащите аудиофайлы прямо в окно Soundpad (поддерживаются форматы MP3, WAV, OGG и другие)</li>
+                    <li>Используйте кнопку "Добавить звуки" для выбора файлов через проводник</li>
+                    <li>Запишите звуки непосредственно в программе с помощью встроенного рекордера</li>
+                    <li>Импортируйте целые папки со звуками для быстрого наполнения библиотеки</li>
+                </ul>
+                
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1566345566685-9b7c08fcab3a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Добавление звуков в Soundpad" class="guide-image">
+                    <p class="image-caption">Добавление звуков в библиотеку Soundpad</p>
+                </div>
+                
+                <div class="tips">
+                    <h3>Организация звуков</h3>
+                    <p>Для удобства использования создавайте папки и категории для звуков. Например, "Мемы", "Игровые звуки", "Музыкальные отрывки". Это поможет быстро находить нужные звуки во время общения.</p>
+                </div>
+            </div>
+        </section>
+        <section class="content-section" id="usage">
+            <h2>Использование Soundpad</h2>
+            
+            <div class="step">
+                <h3><span class="step-number">1</span> Воспроизведение звуков</h3>
+                <p>Для воспроизведения звука просто выберите его в библиотеке и нажмите кнопку воспроизведения или назначенную горячую клавишу.</p>
+                
+                <div class="tips">
+                    <h3>Полезный совет</h3>
+                    <p>Вы можете воспроизводить звуки, даже когда Soundpad свернут или работает в фоновом режиме, используя назначенные горячие клавиши. Это особенно удобно во время игр или видеозвонков.</p>
+                </div>
+                
+                <p>Soundpad позволяет настраивать параметры воспроизведения для каждого звука индивидуально: громкость, скорость воспроизведения, возможность зацикливания и другие.</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">2</span> Настройка громкости и эффектов</h3>
+                <p>Soundpad позволяет регулировать громкость каждого звука индивидуально, а также применять звуковые эффекты:</p>
+                <ul>
+                    <li>Используйте ползунки громкости для настройки уровня звука относительно вашего микрофона</li>
+                    <li>Применяйте эффекты, такие как эхо, изменение тона или скорости воспроизведения</li>
+                    <li>Настройте громкость микрофона и звуков отдельно для оптимального баланса</li>
+                    <li>Используйте функцию "Дуэт микрофона" для одновременной передачи вашего голоса и звука</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">3</span> Интеграция с другими программами</h3>
+                <p>Для использования Soundpad с другими программами (Discord, Skype, игры):</p>
+                <ol>
+                    <li>Откройте настройки звука в целевой программе</li>
+                    <li>В качестве устройства ввода выберите "Микрофон (Soundpad)" или "Soundpad Virtual Audio Device"</li>
+                    <li>Убедитесь, что ваш реальный микрофон выбран в Soundpad как устройство записи</li>
+                    <li>Протестируйте настройки, воспроизведя любой звук из библиотеки Soundpad</li>
+                </ol>
+                
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Интеграция Soundpad с Discord" class="guide-image">
+                    <p class="image-caption">Настройка Soundpad в Discord</p>
+                </div>
+            </div>
+        </section>
+        <section class="content-section" id="keybinds">
+            <h2>Горячие клавиши Soundpad</h2>
+            <p>Горячие клавиши значительно ускоряют работу с Soundpad. Вот основные комбинации по умолчанию:</p>
+            
+            <table class="keybinds-table">
+                <thead>
+                    <tr>
+                        <th>Действие</th>
+                        <th>Горячая клавиша</th>
+                        <th>Описание</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Воспроизвести выбранный звук</td>
+                        <td><span class="key">F9</span></td>
+                        <td>Воспроизводит звук, выбранный в библиотеке</td>
+                    </tr>
+                    <tr>
+                        <td>Остановить воспроизведение</td>
+                        <td><span class="key">F10</span></td>
+                        <td>Останавливает текущее воспроизведение звука</td>
+                    </tr>
+                    <tr>
+                        <td>Повторить последний звук</td>
+                        <td><span class="key">F11</span></td>
+                        <td>Повторно воспроизводит последний использованный звук</td>
+                    </tr>
+                    <tr>
+                        <td>Включить/выключить микрофон</td>
+                        <td><span class="key">Ctrl+F9</span></td>
+                        <td>Быстрое отключение и включение микрофона</td>
+                    </tr>
+                    <tr>
+                        <td>Записать новый звук</td>
+                        <td><span class="key">Ctrl+R</span></td>
+                        <td>Запускает запись нового звука</td>
+                    </tr>
+                    <tr>
+                        <td>Остановить запись</td>
+                        <td><span class="key">Ctrl+S</span></td>
+                        <td>Останавливает запись и сохраняет звук</td>
+                    </tr>
+                    <tr>
+                        <td>Приостановить/возобновить воспроизведение</td>
+                        <td><span class="key">Ctrl+P</span></td>
+                        <td>Приостанавливает или возобновляет текущее воспроизведение</td>
+                    </tr>
+                    <tr>
+                        <td>Перейти к следующему звуку</td>
+                        <td><span class="key">Ctrl+→</span></td>
+                        <td>Выбирает следующий звук в библиотеке</td>
+                    </tr>
+                    <tr>
+                        <td>Перейти к предыдущему звуку</td>
+                        <td><span class="key">Ctrl+←</span></td>
+                        <td>Выбирает предыдущий звук в библиотеке</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="tips">
+                <h3>Настройка горячих клавиш</h3>
+                <p>Вы можете изменить горячие клавиши в настройках Soundpad. Для этого перейдите в меню "Настройки" → "Горячие клавиши" и назначьте комбинации, удобные для вас. Вы также можете назначить индивидуальные горячие клавиши для каждого звука в библиотеке.</p>
+            </div>
+        </section>
+        <section class="content-section" id="troubleshooting">
+            <h2>Решение распространенных проблем</h2>
+            
+            <div class="step">
+                <h3><span class="step-number">1</span> Звуки не воспроизводятся в программе</h3>
+                <p><strong>Возможные причины и решения:</strong></p>
+                <ul>
+                    <li>Убедитесь, что в целевой программе выбран "Микрофон (Soundpad)" как устройство ввода</li>
+                    <li>Проверьте, не отключен ли виртуальный микрофон Soundpad в настройках звука Windows/macOS/Linux</li>
+                    <li>Убедитесь, что Soundpad запущен и работает в фоновом режиме</li>
+                    <li>Проверьте, не отключен ли звук в самом Soundpad (иконка в трее)</li>
+                    <li>Перезапустите Soundpad и целевую программу</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">2</span> Проблемы с качеством звука</h3>
+                <p><strong>Как улучшить качество звука:</strong></p>
+                <ul>
+                    <li>Используйте аудиофайлы высокого качества (рекомендуется 192 кбит/с или выше)</li>
+                    <li>Отрегулируйте громкость звуков в Soundpad, чтобы избежать искажений</li>
+                    <li>В настройках Soundpad выберите оптимальную частоту дискретизации (рекомендуется 44.1 кГц)</li>
+                    <li>Убедитесь, что в настройках Windows/macOS/Linux не включены улучшения звука, которые могут конфликтовать с Soundpad</li>
+                    <li>Попробуйте разные кодеки для воспроизведения звуков в настройках Soundpad</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">3</span> Soundpad не записывает звук</h3>
+                <p><strong>Проверьте следующие настройки:</strong></p>
+                <ul>
+                    <li>Убедитесь, что в Soundpad выбран правильный микрофон как устройство записи</li>
+                    <li>Проверьте, не отключен ли микрофон в настройках системы</li>
+                    <li>Убедитесь, что у Soundpad есть разрешение на доступ к микрофону</li>
+                    <li>Проверьте уровень громкости микрофона в настройках Soundpad и системы</li>
+                    <li>Попробуйте записать звук с другого приложения, чтобы убедиться, что микрофон работает</li>
+                </ul>
+                
+                <div class="platform-specific windows">
+                    <div class="tips">
+                        <h3>Для пользователей Windows</h3>
+                        <p>В Windows 10/11 проверьте настройки конфиденциальности микрофона: Пуск → Настройки → Конфиденциальность → Микрофон → разрешите доступ для Soundpad. Также проверьте настройки исключений в Защитнике Windows.</p>
+                    </div>
+                </div>
+                
+                <div class="platform-specific mac">
+                    <div class="tips">
+                        <h3>Для пользователей macOS</h3>
+                        <p>В macOS перейдите в Системные настройки → Защита и безопасность → Конфиденциальность → Микрофон и разрешите доступ для Soundpad. Перезапустите программу после изменения настроек.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">4</span> Задержка при воспроизведении звуков</h3>
+                <p><strong>Как уменьшить задержку:</strong></p>
+                <ul>
+                    <li>Уменьшите размер буфера в настройках Soundpad (Настройки → Аудио)</li>
+                    <li>Закройте другие ресурсоемкие приложения, которые могут использовать аудиодрайверы</li>
+                    <li>Попробуйте использовать другой аудиодрайвер (ASIO, если доступно)</li>
+                    <li>Обновите аудиодрайверы вашей звуковой карты</li>
+                    <li>Убедитесь, что Soundpad использует ту же частоту дискретизации, что и ваша система</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Soundpad Guide</h3>
+                    <p>Исчерпывающее руководство по использованию программы Soundpad на всех платформах.</p>
+                    <p>Создано для помощи пользователям в настройке и эффективном использовании Soundpad.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="#installation">Установка</a></li>
+                        <li><a href="#interface">Интерфейс</a></li>
+                        <li><a href="#usage">Использование</a></li>
+                        <li><a href="#keybinds">Горячие клавиши</a></li>
+                        <li><a href="#troubleshooting">Решение проблем</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Полезные ресурсы</h3>
+                    <ul>
+                        <li><a href="https://www.leppsoft.com/soundpad/" target="_blank">Официальный сайт Soundpad</a></li>
+                        <li><a href="https://www.leppsoft.com/soundpad/manual/" target="_blank">Официальная документация</a></li>
+                        <li><a href="https://discord.com/invite/gaming" target="_blank">Сообщество Discord</a></li>
+                        <li><a href="https://www.youtube.com/results?search_query=soundpad+tutorial" target="_blank">Видеоуроки на YouTube</a></li>
+                        <li><a href="https://www.reddit.com/r/Soundpad/" target="_blank">Сообщество на Reddit</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Soundpad Guide. Все права защищены. Данный сайт является фанатским руководством и не связан с официальными разработчиками Soundpad.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
